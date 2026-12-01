@@ -2,6 +2,8 @@
 
 Live site: **https://fgamboa-stars.github.io**
 
+Resume: **[View my resume](https://drive.google.com/file/d/1X9bY0cb_JpOJMmYT6ejLIDZt45osbnoC/view?usp=sharing)**
+
 ## Purpose
 
 This is my personal portfolio. It introduces me to employers and shows my work while I look for an entry-level role in tech operations: data center, hardware, or logistics support.
@@ -11,7 +13,7 @@ The page has four sections:
 - **Intro:** a short professional bio covering 8 years in warehouse operations, logistics, and skilled trades.
 - **About:** my current focus as an i.c. stars intern and a list of skills.
 - **Projects:** work I've built, starting with [Anime Filler Finder](https://github.com/fgamboa-stars/Anime-Filler).
-- **Contact:** email, GitHub, and LinkedIn.
+- **Contact:** email, GitHub, LinkedIn, and resume.
 
 ## Setup
 
