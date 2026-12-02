@@ -12,7 +12,7 @@ The page has four sections:
 
 - **Intro:** a short professional bio covering 8 years in warehouse operations, logistics, and skilled trades.
 - **About:** my current focus as an i.c. stars intern and a list of skills.
-- **Projects:** work I've built, starting with [Anime Filler Finder](https://github.com/fgamboa-stars/Anime-Filler).
+- **Projects:** work I've built, starting with [Anime Filler Finder](https://animefiller.vercel.app) ([code](https://github.com/fgamboa-stars/Anime-Filler)).
 - **Contact:** email, GitHub, LinkedIn, and resume.
 
 ## Setup
